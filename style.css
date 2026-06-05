@@ -1,0 +1,61 @@
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif, Arial, sans-serif, sans-serif;
+    background:#f4f4f4;
+    display:flex;
+    justify-content:center;
+    margin-top:50px;
+}
+
+.container{
+    background:beige;
+    padding:20px;
+    width:500px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+}
+
+.input-section{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+input,button{
+    padding:10px;
+}
+
+button{
+    cursor:pointer;
+    background:brown;
+    color:whitesmoke;
+    border:none;
+}
+
+ul{
+    list-style:none;
+    padding:0;
+}
+
+li{
+    background:#eee;
+    margin-top:10px;
+    padding:10px;
+    border-radius:5px;
+}
+
+.completed{
+    text-decoration:line-through;
+    color:black;
+}
+
+.task-buttons{
+    margin-top:10px;
+}
+
+.task-buttons button{
+    margin-right:5px;
+}
